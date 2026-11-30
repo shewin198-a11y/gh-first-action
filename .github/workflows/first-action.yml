@@ -8,4 +8,8 @@ jobs:
         run: echo "Hello World!"
       - name: Print goodbye
         run: echo "Done - Bye!"
+      - name: Print Greeting with Goodbye
+        run: |
+          echo "Hello and"
+          echo "Done Good bye"
       
